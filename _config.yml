@@ -1,0 +1,6 @@
+title: "How to Master Functional Programming: The Complete 2027 Roadmap (Haskell, OCaml, Elixir, FP in JavaScript and Python)"
+description: "How to master functional programming in 2027: a free staged roadmap covering pure functions, types, monads and effects, with Haskell, OCaml, Elixir, F#, and FP in JavaScript, TypeScript and Python tracks, exercises and legally free books."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
